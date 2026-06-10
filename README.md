@@ -1,2 +1,4 @@
 # My-MachineLearningLab
 Machine Learning Laboratory
+这是一个机器学习算法可视化实验室
+下载对应的html文件后用电脑双击即可运行
